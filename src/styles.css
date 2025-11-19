@@ -1,0 +1,240 @@
+/* -------------------------
+   GLOBAL STYLES
+-------------------------- */
+
+body {
+  font-family: Arial, sans-serif;
+  background: #e9e7e7;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+/* -------------------------
+   CARD STYLES
+-------------------------- */
+
+.cards-row {
+  display: flex;
+flex-direction: row;
+  gap: 20px;
+  justify-content: start;
+  flex-wrap: wrap;
+
+}
+
+.card {
+  background: #979393;
+  padding: 20px;
+  border-radius: 14px;
+  width: 30%;
+  box-shadow: 0 4px 10px rgba(119, 116, 116, 0.1);
+}
+
+.green {
+  color: #00d653;
+}
+
+.orange {
+  color: #ff5c33;
+}
+
+.btn-green,
+.btn-orange,
+.btn-cancel {
+  margin-top: 10px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+}
+
+.btn-green {
+  background: #00d653;
+}
+
+.btn-orange {
+  background: #ff5c33;
+}
+
+.btn-cancel {
+  background: #777;
+  color: white;
+}
+
+/* -------------------------
+   MODAL
+-------------------------- */
+
+.modal-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 350px;
+}
+
+.modal form input,
+.modal form select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* -------------------------
+   BOTTOM SECTION
+-------------------------- */
+
+.bottom-section {
+  display: flex;
+  gap: 20px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+.recent-box,
+.top-expenses-container {
+  width: 48%;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+}
+
+.transaction {
+  display: flex;
+  justify-content: space-between;
+  background: #f7f7f7;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+.transaction h4 {
+  margin: 3px 0;
+}
+
+.delete-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  gap: 5px;
+}
+
+/* -------------------------
+   TOP EXPENSE CHARTS
+-------------------------- */
+
+/* .top-expenses-container {
+  display: flex;
+  gap: 20px;
+  width: 30%;
+  flex-wrap: wrap;
+} */
+
+/* .top-expenses-box,
+.pie-box {
+  background: white;
+  width: 48%;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(80, 78, 78, 0.1);
+} */
+ top-expenses-container .top-expenses-box
+ {
+  background: white;
+    display: flex;
+  justify-content: center;
+  width: 50%;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(80, 78, 78, 0.1);
+  flex-wrap: wrap-reverse;
+}
+
+
+/* -------------------------
+   RESPONSIVE DESIGN
+-------------------------- */
+
+/* For tablets 900px and below */
+@media (max-width: 900px) {
+  .card {
+    width: 100%;
+  }
+
+  .recent-box,
+  .top-expenses-container {
+    width: 100%;
+  }
+
+  .top-expenses-box,
+  .pie-box {
+    width: 100%;
+  }
+}
+
+/* For mobile 600px and below */
+@media (max-width: 600px) {
+  .cards-row {
+    flex-direction: column;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .recent-box {
+    width: 100%;
+  }
+
+  .top-expenses-container {
+    flex-direction: column;
+  }
+
+  .top-expenses-box,
+  .pie-box {
+    width: 100%;
+  }
+
+  .transaction {
+    flex-direction: column;
+    text-align: left;
+  }
+
+  .transaction .right-section {
+    margin-top: 10px;
+  }
+
+  .modal {
+    width: 90%;
+  }
+}
